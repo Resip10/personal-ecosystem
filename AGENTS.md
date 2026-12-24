@@ -1,0 +1,11 @@
+# Agent instructions
+
+This is a public showcase. Publish only reviewed, non-sensitive summaries. Never copy private notes, internal roadmaps, financial hypotheses, credentials, or personal documents here.
+
+- Explain what each significant step does, why it is needed, and relevant trade-offs before executing it.
+- Work only on assigned tasks, in a dedicated branch or worktree after repository initialization.
+- Use the owner-approved Git identity; never invent or use an agent identity for commits. Do not bypass identity requirements.
+- Read existing files first; preserve uncommitted user changes.
+- Record only verified results and clearly label proposals.
+- Do not merge or publish new changes without the configured approval process.
+- Run relevant checks and report what was actually verified.
