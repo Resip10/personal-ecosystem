@@ -1,9 +1,14 @@
 # Current status
 
-Last updated: 2026-12-24.
+Last verified on 25 December 2026.
 
-- Completed: initial architecture discussion, documentation draft and GitHub repository creation.
-- Planned: local setup and synchronization, first validated product hypothesis, first complete engineering workflow.
-- Not yet verified: integrations, deployed software, automated pipelines, commercial results.
+| Milestone | Evidence |
+| --- | --- |
+| Knowledge base connected | Obsidian opened the Git working folder. The first push and pull produced matching local and remote commits. |
+| Idea intake verified | Merging a brief triggered GitHub Actions and created one draft card in GitHub Projects. A repeat run preserved existing cards and their statuses. |
 
-Update this page only with approved, verified summaries.
+## Automation boundary
+
+A person approves the brief and selects a card for research. The workflow sends the title and a link to the board. Moving a card to Research currently records a decision to investigate. Automatic research and development remain future work.
+
+The notes, execution logs and board are private. This snapshot is updated manually when a milestone is verified.
