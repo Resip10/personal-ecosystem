@@ -1,13 +1,13 @@
 # Architecture overview
 
-Target architecture — not deployed or validated yet.
+See [current status](../STATUS.md) for verified milestones and remaining work.
 
-| Concern | Planned tool / approach |
+| Concern | Tool or approach |
 |---|---|
 | Knowledge | Markdown and Obsidian |
 | Code and documentation | Independent Git repositories |
 | Planning | GitHub Issues and Projects |
-| Engineering agents | Codex and Claude Code |
+| Engineering agents | Codex by default. Claude Code only on explicit request. |
 | Review and delivery | Pull requests, tests, human approval, CI when configured |
 | Content | Reviewed technical write-ups based on evidence |
 
