@@ -4,28 +4,22 @@ An evolving overview of my approach to building independent software products, c
 
 ## Working today
 
-**Two milestones verified** · 25 December 2026 · [Status and evidence](STATUS.md)
+**Three milestones verified** · [Status and evidence](STATUS.md)
 
 ```mermaid
 flowchart TD
-    chat["AI-assisted brief"] --> pr["Pull request"]
-    vault["Obsidian and Markdown"] --> pr
-    pr -->|Human approval| git["GitHub · main"]
-    git -->|Push| actions["GitHub Actions"]
-    actions -->|Eligible brief| board["GitHub Projects · Inbox"]
-    board -->|Manual selection| research["Research"]
-    research -.-> next["Automated research report"]
-    classDef live fill:#dcfce7,stroke:#15803d,color:#14532d
-    classDef human fill:#fef3c7,stroke:#b45309,color:#78350f
-    classDef future fill:#f1f5f9,stroke:#64748b,color:#334155,stroke-dasharray:5 4
-    class chat,vault,git,actions,board live
-    class pr,research human
-    class next future
+    brief["Brief from chat or Obsidian"] -->|Approved pull request| main["GitHub · main"]
+    main -->|GitHub Actions| inbox["Projects · Inbox"]
+    inbox -->|Manual selection| research["Research"]
+    research -->|On request| report["Report and decision"]
+    report --> pause["Archive"]
+    report -->|Proceed| plan["Specification and issue plan"]
+    plan -.-> issues["Product issues"]
+    issues -->|On request| queue["Read-only queue check"]
+    queue -.-> delivery["Implementation and review"]
 ```
 
-Green marks connected components. Amber marks human decisions. The dashed path is planned.
-
-An end-to-end test turned one approved brief into one board card. The next step is to test whether a research report can help a person decide which ideas to pursue.
+Only intake runs automatically. Dotted arrows mark handoffs still to be tested on a real product.
 
 ## Working principles
 
@@ -33,7 +27,7 @@ An end-to-end test turned one approved brief into one board card. The next step 
 - Use Git and Markdown as portable foundations.
 - Keep project-specific decisions with code.
 - Record evidence, alternatives, limitations and lessons learned.
-- Combine Codex and Claude Code with independent review and human approval.
+- Use Codex by default, with independent review and owner approval.
 - Share only approved, non-sensitive summaries publicly.
 
 ## Project portfolio

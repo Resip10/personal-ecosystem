@@ -1,14 +1,15 @@
 # Current status
 
-Last verified on 25 December 2026.
+Last verified on 28 December 2026.
 
 | Milestone | Evidence |
 | --- | --- |
 | Knowledge base connected | Obsidian opened the Git working folder. The first push and pull produced matching local and remote commits. |
 | Idea intake verified | Merging a brief triggered GitHub Actions and created one draft card in GitHub Projects. A repeat run preserved existing cards and their statuses. |
+| Research tested | An on-demand report informed a decision to shelve an idea before development. |
 
-## Automation boundary
+## Development in progress
 
-A person approves the brief and selects a card for research. The workflow sends the title and a link to the board. Moving a card to Research currently records a decision to investigate. Automatic research and development remain future work.
+The product template covers specifications, acceptance criteria and issue planning. A read-only queue check identifies potential handoffs on request. Moving a card does not start an agent. The next test is to take one product issue through implementation, independent review and an owner-approved merge.
 
-The notes, execution logs and board are private. This snapshot is updated manually when a milestone is verified.
+The underlying records and board are private. This summary is maintained manually.
